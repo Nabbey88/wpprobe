@@ -1,8 +1,6 @@
 module github.com/Chocapikk/wpprobe
 
-go 1.23.0
-
-toolchain go1.24.3
+go 1.25.0
 
 require (
 	github.com/Masterminds/semver v1.5.0
@@ -12,7 +10,7 @@ require (
 	github.com/schollz/progressbar/v3 v3.18.0
 	github.com/spf13/cobra v1.8.1
 	golang.org/x/net v0.43.0
-	golang.org/x/text v0.28.0
+	golang.org/x/text v0.39.0
 )
 
 require (
